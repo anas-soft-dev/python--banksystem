@@ -1,0 +1,26 @@
+[
+    {
+        "account_no": "sav-1",
+        "holder_name": "Ali",
+        "account_type": "saving",
+        "balance": 1000,
+        "pin": "1234",
+        "interest_rate": 5
+    },
+    {
+        "account_no": "crt-1",
+        "holder_name": "Ahmed",
+        "account_type": "current",
+        "balance": 1000,
+        "pin": "1234",
+        "overdraft_limit": 1000
+    },
+    {
+        "account_no": "sav-2",
+        "holder_name": "Sania",
+        "account_type": "saving",
+        "balance": 5000,
+        "pin": "1234",
+        "interest_rate": 5
+    }
+]
